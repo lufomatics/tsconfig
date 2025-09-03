@@ -1,0 +1,5 @@
+# --- TypeScript Project Defaults ---
+* text=auto eol=lf
+
+# Generated files
+dist/** -diff linguist-generated=true
